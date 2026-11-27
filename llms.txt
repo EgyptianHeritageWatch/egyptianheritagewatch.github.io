@@ -12,7 +12,7 @@ Every entry cites its source; connections are documented relationships, not find
 - **Terry Garcia** (Executive Vice-President, National Geographic Society): Hawass wrote in 2011 that Garcia was the person who asked him to become a National Geographic explorer. According to documents reviewed, correspondence on joint projects was sent to Hawass's home address rather than to the SCA. Sources: Hawass blog, May 2011; Correspondence reviewed.
 - **Suzanne Mubarak** (First Lady of Egypt 1981–2011): Political patron. Charities linked to her received donations under the Tutankhamun tour deal; she wrote the foreword to the exhibition catalogue. Sources: Ahram Online, 2 Apr 2012; Exhibit Merchandising, 2007.
 - **Farouk Hosny** (Minister of Culture 1987–2011, Hawass's superior): National Geographic's 2004 Form 990 records an exhibition of his paintings at the Society's Washington premises — while his ministry approved the Society's projects in Egypt. Sources: NatGeo IRS Form 990 (2004), p. 119.
-- **Khaled el-Enany** (Minister of Antiquities 2016–2022; UNESCO Director-General since November 2025): Minister when the 2021 Saqqara permit was issued. Egyptian heritage scholars accuse his ministry of removing historic sites from the protected register, allowing demolitions; an October 2025 scholars' petition to UNESCO criticised cement-based restorations at Karnak approved on his watch. In October 2025 he publicly defended Hawass against his critics. Sources: Scholars' petition to UNESCO, Oct 2025; Public statements, Oct 2025.
+- **Khaled el-Enany** (Minister of Antiquities 2016–2022; UNESCO Director-General since November 2025): Minister when the 2021 Saqqara permit was issued. Egyptian heritage scholars accuse his ministry of removing historic sites from the protected register, allowing demolitions; an October 2025 scholars' petition to UNESCO criticised cement-based restorations at Karnak approved on his watch. In October 2025 Hawass defended him on television, calling the Egyptians who wrote to UNESCO "the nasty Egyptians". Sources: Letter to UNESCO member states, Oct 2025; Al-Nahar TV via Al-Estiklal, 7 Oct 2025.
 - **Mostafa Waziri** (Secretary-General, Supreme Council of Antiquities, Sept 2017 – March 2024): Trained under Hawass at Saqqara. Head of the SCA when the 2021 permit was issued. Left office in March 2024 after his plan to re-clad the Menkaure pyramid was halted following international criticism. In August 2026 Masrawy reported that he appears with Hawass in adverts for $17,000-per-person tours promising "exclusive access" to closed sites, and asked who authorises that access and where the fees go. Sources: Masrawy, Aug 2026; Security approval no. 259 (2021).
 - **Clovis Rossillon** (President of FFAR; film producer (Orichalcum Pictures)): Funds Hawass's Saqqara mission. Listed on the 2021 permit as photographer. Sources: Security approval no. 259 (2021); Al-Ahram Hebdo, Feb 2023; French company register.
 - **FFAR** (Fonds Français pour l'Archéologie et la Recherche (Paris)): Paris endowment fund registered July 2021 (SIREN 914 276 407), presided by Clovis Rossillon. Funds Hawass's Saqqara mission and doctoral grants for Egyptian ministry staff. Sources: French register, SIREN 914 276 407; IFAO doctoral programme.
@@ -33,7 +33,7 @@ Every entry cites its source; connections are documented relationships, not find
 - 2011 — 22 complaints: Hawass himself said 22 complaints were filed against him that year. All were later shelved.
 - April 2012 — Charged over the Tutankhamun tours: The Prosecutor-General charged him with wasting public funds over the touring-exhibition contracts; a court had found the underlying agreement breached the antiquities law. Prosecutors shelved the case in May 2014, saying revenues had reached the treasury.
 - October 2013 — US inquiry reported: Media reported that the US Department of Justice was examining National Geographic's payments to him. Not confirmed; no charges.
-- 2014 — The pyramid samples case: After convicting three Germans and six Egyptians for removing samples from Khufu's pyramid, the Giza court referred Hawass's role in approving their visit to prosecutors. The outcome was never published.
+- 2014 — The pyramid samples case: After convicting three Germans and six Egyptians for removing samples from Khufu's pyramid, the Giza court referred Hawass's role in approving their visit to prosecutors. The outcome was never published. Hawass denied any wrongdoing, saying he was not in office in 2013; Germany returned the samples in August 2014.
 - 2014 — A €30 million contract: Al-Ahram's portal reported that an Administrative Prosecution technical report linked him to irregularities in a €30 million SCA contract. No trial followed. (Source page currently offline.)
 - 2024 — Foreign-funding complaint shelved: Complaint to the Attorney General over foreign funding of his excavations through the Bibliotheca Alexandrina centre. Shelved by Alexandria's Public Funds Prosecution in September 2024.
 - September 2026 — Complaint over state staff on private digs: Complaint to the Administrative Prosecution challenging SCA decisions 2772–2774 (August 2026), which assign public employees to excavation teams linked to the Zahi Hawass Foundation.
@@ -42,3 +42,33 @@ Every entry cites its source; connections are documented relationships, not find
 
 - National Geographic Society IRS Form 990 returns, 2002–2010 (payments to Hawass as Explorer-in-Residence)
 - Letter to UNESCO member states on Khaled el-Enany's candidacy, 2025: https://egyptianheritagewatch.github.io/docs/unesco-letter-2025-en.pdf
+
+## Exhibitions abroad
+
+- Tutankhamun to Rome in 2027?: On 23 March 2026 the Rome daily Il Messaggero published an interview headlined “My dream for Rome: to bring Tutankhamun”. Hawass said a Tutankhamun exhibition was being planned to leave Egypt in mid-2027, adding that the project had not yet been approved by the Egyptian authorities. The paper described him as promoter and inspirer of “Treasures of the Pharaohs” at the Scuderie del Quirinale. The same evening he gave a ticketed talk on the exhibition at Rome's Teatro Argentina. Tutankhamun's complete collection has been on display at the Grand Egyptian Museum since November 2025.
+- A bracelet lost on the way to Rome: In September 2025 a 3,000-year-old gold bracelet disappeared from the restoration laboratory of the Egyptian Museum in Tahrir while objects were being prepared for “Treasures of the Pharaohs” in Rome. Egypt's Ministry of Interior said a restorer had taken it and sold it to a gold workshop, where it was melted down. The minister acknowledged that the laboratory had no surveillance cameras.
+- “Whoever does not send our antiquities abroad is a coward”: On Egyptian television on 4 May 2020 Hawass said that whoever sends Egypt's antiquities abroad for exhibitions is a patriot and whoever does not is “a coward and afraid”. In the same programme he described a planned tour of 20 lectures in the United States, each attended by about 4,000 people paying $50 to $150, and said his income comes from three sources: his books, his lectures and his television programmes.
+- Bologna, October 2026: A touring Tutankhamun show of replicas opened at Palazzo Belloni in Bologna on 3 October 2026 with a keynote lecture by Hawass and, the same afternoon, a signing of his new book, The Man with the Hat.
+- What the law says: Article 10 of the Antiquities Protection Law (No. 117 of 1983) governs exhibitions abroad. The original 1983 text excluded unique pieces from travel. The 1991 amendment (Law 12) excluded pieces the board designates as unique or at risk of damage. The 2018 amendment (Law 91) replaced this with a Technical Committee for Foreign Exhibitions and a presidential decree after cabinet review, with procedures left to the executive regulations.
+
+## Individual pages
+
+- Zahi Hawass: https://egyptianheritagewatch.github.io/people/zahi-hawass.html
+- National Geographic Society: https://egyptianheritagewatch.github.io/people/national-geographic-society.html
+- Terry Garcia: https://egyptianheritagewatch.github.io/people/terry-garcia.html
+- Suzanne Mubarak: https://egyptianheritagewatch.github.io/people/suzanne-mubarak.html
+- Farouk Hosny: https://egyptianheritagewatch.github.io/people/farouk-hosny.html
+- Khaled el-Enany: https://egyptianheritagewatch.github.io/people/khaled-el-enany.html
+- Mostafa Waziri: https://egyptianheritagewatch.github.io/people/mostafa-waziri.html
+- Clovis Rossillon: https://egyptianheritagewatch.github.io/people/clovis-rossillon.html
+- FFAR: https://egyptianheritagewatch.github.io/people/ffar.html
+- Bibliotheca Alexandrina — Hawass Center: https://egyptianheritagewatch.github.io/people/bibliotheca-alexandrina-hawass-center.html
+- Zahi Hawass Foundation: https://egyptianheritagewatch.github.io/people/zahi-hawass-foundation.html
+- Kathleen Martínez: https://egyptianheritagewatch.github.io/people/kathleen-martinez.html
+- Archaeological Paths: https://egyptianheritagewatch.github.io/people/archaeological-paths.html
+- Mohamed Ismail: https://egyptianheritagewatch.github.io/people/mohamed-ismail.html
+- Mark Lehner: https://egyptianheritagewatch.github.io/people/mark-lehner.html
+- Edgar Cayce Foundation / ARE: https://egyptianheritagewatch.github.io/people/edgar-cayce-foundation-are.html
+- Joseph Schor: https://egyptianheritagewatch.github.io/people/joseph-schor.html
+- Janice Kamrin: https://egyptianheritagewatch.github.io/people/janice-kamrin.html
+- Art D'Égypte: https://egyptianheritagewatch.github.io/people/art-degypte.html
